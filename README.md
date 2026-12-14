@@ -2,7 +2,7 @@
 
 Public source mirror of the OrthTriad writeup for the White Circle Halo 1.3.1 competition: three locked H200 optimization tracks (`opt-hf`, `opt-meta`, `opt-inkling`), `Muse-Glimmer-30B` offline DAPO post-training (`ft-meta`), 198,655-event multimodal White Circle telemetry, and 59 verified Lean 4 proofs.
 
-- **Live Hugging Face Space:** [ahrazzle/halo-orthtriad-writeup](https://huggingface.co/spaces/ahrazzle/halo-orthtriad-writeup) (mirrored commit `f8d97bd1acf0`, `2026-12-14T07:04:40Z`)
+- **Live Hugging Face Space:** [ahrazzle/halo-orthtriad-writeup](https://huggingface.co/spaces/ahrazzle/halo-orthtriad-writeup) (mirrored commit `83eb0029d408`, `2026-12-14T07:46:57Z`)
 - **Public Competition Fork:** [ahrazzle/halo](https://github.com/ahrazzle/halo) (`opt-hf`, `opt-meta`, `opt-inkling`)
 - **Companion Telemetry Showcase:** [Foundation-0/wc-showcase](https://github.com/Foundation-0/wc-showcase)
 - **Team Lead:** `@ahrazzle`
